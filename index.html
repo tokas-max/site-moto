@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOKAS MOTO — Mobilité électrique, Fianarantsoa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-bg" id="heroBg" src="images/new-yamaha-fz-electric-render-motorcycle-2-1068x801.jpg" alt="Voltra E2 — moto électrique">
+  <div class="hero-bg-overlay"></div>
+
+  <nav class="hero-nav">
+    <div class="side left">
+      <a href="#catalogue">Modèles</a>
+      <a href="#avis">Galerie</a>
+      <a href="#simulateur">Achat</a>
+    </div>
+    <div class="hero-logo"><svg class="logo-mark" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="17" r="3"/><circle cx="19" cy="17" r="3"/><path d="M5 17 L10 9 L15 9 L19 17 M10 9 L12 5 L16 6"/></svg>TOKAS<span>MOTO</span></div>
+    <div class="side right">
+      <a href="#avis">Communauté</a>
+      <a href="#atouts">À propos</a>
+      <a href="#contact" class="nav-cta-sm">Acheter</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.5A9 9 0 1 1 11.5 3a7 7 0 0 0 9.5 9.5z"/></svg>
+      </button>
+      <a href="admin.html" class="nav-admin-link" title="Espace admin" aria-label="Espace admin">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+      </a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="hero-stage">
+    <div class="hero-copy">
+      <div class="eyebrow">Édition électrique 2026</div>
+      <h1>VOLTRA<br>E2</h1>
+      <p>Zéro émission, autonomie longue distance et recharge en 3h30. La mobilité électrique pensée pour les routes de Fianarantsoa.</p>
+      <a href="#catalogue" class="explore-link">En savoir plus <span class="arrow">→</span></a>
+    </div>
+
+    <div class="specs-panel">
+      <div class="spec"><strong>8.5 kWh</strong><span>Batterie</span></div>
+      <div class="spec"><strong>140 km/h</strong><span>Vitesse max</span></div>
+      <div class="spec"><strong>15 kW</strong><span>Puissance</span></div>
+    </div>
+  </div>
+
+  <div class="hero-footer">
+    <div class="social-icons">
+      <a href="#" aria-label="Facebook">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="#" aria-label="LinkedIn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9h4v2s1-2 4-2 5 2 5 6v7h-4v-6c0-2-1-3-3-3s-3 1-3 3v6h-4z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-progress">
+      <div class="bar"></div>
+      <button id="scrollNext" aria-label="Voir le catalogue">→</button>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="strip-track">
+    <span>Garantie 24 mois</span><span>Contrôle 42 points</span><span>Financement en 48h</span><span>SAV agréé toutes marques</span><span>Livraison Fianarantsoa &amp; régions</span><span>Essai routier gratuit</span>
+    <span>Garantie 24 mois</span><span>Contrôle 42 points</span><span>Financement en 48h</span><span>SAV agréé toutes marques</span><span>Livraison Fianarantsoa &amp; régions</span><span>Essai routier gratuit</span>
+  </div>
+</div>
+
+<section id="catalogue">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Le catalogue</div>
+        <h2>Trouve ta machine.</h2>
+      </div>
+      <p>25 modèles en stock, tous inspectés sur 42 points avant livraison. Filtre par catégorie pour affiner ta recherche.</p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">Toutes</button>
+      <button class="filter-btn" data-filter="sportive">Sportive</button>
+      <button class="filter-btn" data-filter="naked">Naked</button>
+      <button class="filter-btn" data-filter="scooter">Scooter</button>
+      <button class="filter-btn" data-filter="cross">Cross / Trail</button>
+      <button class="filter-btn" data-filter="electrique">Électrique</button>
+    </div>
+    <p class="catalog-note" id="catalogNote"></p>
+
+    <div class="catalog-grid" id="catalogGrid">
+      <!-- Rempli dynamiquement par script.js à partir de motos.js -->
+    </div>
+  </div>
+</section>
+
+<section id="atouts">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Pourquoi Tokas Moto</div>
+        <h2>On ne vend pas<br>que des motos.</h2>
+      </div>
+      <p>Chaque moto passe par notre atelier avant d'arriver chez toi. Voici ce qui accompagne chaque vente.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal-el">
+        <div class="why-content">
+          <span class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M12 2a9 9 0 1 0 9 9c0-1.5-.3-2.9-.8-4.2"/><path d="M12 2v4"/></svg></span>
+          <span class="num">01</span>
+          <h3>Contrôle 42 points</h3>
+          <p>Freins, suspensions, électronique, moteur : rien ne quitte l'atelier sans inspection complète.</p>
+        </div>
+      </div>
+      <div class="why-item reveal-el">
+        <div class="why-content">
+          <span class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+          <span class="num">02</span>
+          <h3>Financement rapide</h3>
+          <p>Réponse sous 48h, dossiers étudiés avec nos partenaires bancaires locaux.</p>
+        </div>
+      </div>
+      <div class="why-item reveal-el">
+        <div class="why-content">
+          <span class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/></svg></span>
+          <span class="num">03</span>
+          <h3>Garantie 24 mois</h3>
+          <p>Pièces et main-d'œuvre couvertes, sur le neuf comme sur une large sélection d'occasions.</p>
+        </div>
+      </div>
+      <div class="why-item reveal-el">
+        <div class="why-content">
+          <span class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 1 5.4-5.4l-3-3z"/></svg></span>
+          <span class="num">04</span>
+          <h3>SAV toutes marques</h3>
+          <p>Un atelier équipé pour l'entretien courant comme les réparations plus lourdes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="finance" id="simulateur">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Simulateur</div>
+        <h2>Estime ta mensualité.</h2>
+      </div>
+      <p>Ajuste le prix, l'apport et la durée pour voir une estimation instantanée. Simulation indicative, hors frais de dossier.</p>
+    </div>
+
+    <div class="finance-box">
+      <div class="finance-inputs">
+        <div class="field">
+          <label><span class="field-icon">🏍️</span>Prix de la moto <span class="out" id="priceOut">15 000 000 Ar</span></label>
+          <input type="range" id="priceRange" min="4000000" max="50000000" step="500000" value="15000000">
+        </div>
+        <div class="field">
+          <label><span class="field-icon">💰</span>Apport initial <span class="out" id="downOut">3 000 000 Ar</span></label>
+          <input type="range" id="downRange" min="0" max="20000000" step="250000" value="3000000">
+        </div>
+        <div class="field">
+          <label><span class="field-icon">📅</span>Durée <span class="out" id="monthsOut">24 mois</span></label>
+          <input type="range" id="monthsRange" min="6" max="48" step="6" value="24">
+        </div>
+      </div>
+      <div class="finance-result">
+        <div class="finance-result-top">
+          <div>
+            <div class="lbl">Mensualité estimée</div>
+            <div class="amount" id="monthlyAmount">0 Ar</div>
+          </div>
+          <div class="finance-rate-badge">9,5<span>%/an</span></div>
+        </div>
+
+        <div class="finance-bar">
+          <div class="finance-bar-principal" id="barPrincipal"></div>
+          <div class="finance-bar-interest" id="barInterest"></div>
+        </div>
+        <div class="finance-bar-legend">
+          <span><i class="dot dot-principal"></i>Capital emprunté</span>
+          <span><i class="dot dot-interest"></i>Intérêts</span>
+        </div>
+
+        <div class="finance-breakdown">
+          <div><span>Montant financé</span><strong id="financedOut">0 Ar</strong></div>
+          <div><span>Coût total du crédit</span><strong id="totalCostOut">0 Ar</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="avis">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Avis clients</div>
+        <h2>Ce qu'ils en disent.</h2>
+      </div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal-el">
+        <p>« Dossier de financement bouclé en 2 jours, moto livrée propre et révisée. Rien à redire sur le suivi. »</p>
+        <div class="testi-who"><div class="avatar">HR</div><div><strong>Hery R.</strong><span>Terra X400</span></div></div>
+      </div>
+      <div class="testi-card reveal-el">
+        <p>« J'ai comparé plusieurs concessionnaires, c'est ici que j'ai eu le prix le plus honnête pour ma reprise. »</p>
+        <div class="testi-who"><div class="avatar">NM</div><div><strong>Nirina M.</strong><span>Cité 125</span></div></div>
+      </div>
+      <div class="testi-card reveal-el">
+        <p>« Silencieuse, puissante, et le SAV a été impeccable sur ma Voltra dès la première révision. »</p>
+        <div class="testi-who"><div class="avatar">TF</div><div><strong>Tojo F.</strong><span>Voltra E2</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Passe nous voir.</h2>
+      </div>
+      <p>Essai routier gratuit sur simple rendez-vous, du lundi au samedi.</p>
+    </div>
+
+    <form id="contactForm" class="contact-form-card">
+      <div class="field-pair">
+        <input type="email" name="email" placeholder="Adresse e-mail" required>
+        <input type="tel" name="telephone" placeholder="Téléphone" required>
+      </div>
+      <input type="text" name="nom" placeholder="Nom complet" required>
+      <select name="modele">
+        <option value="">Modèle qui t'intéresse (optionnel)</option>
+        <option>Raptor GSR 650</option>
+        <option>Falco N3</option>
+        <option>Cité 125</option>
+        <option>Terra X400</option>
+        <option>Raptor GSR 1000</option>
+        <option>Voltra E2</option>
+      </select>
+      <textarea name="message" placeholder="Ton message"></textarea>
+      <button type="submit" class="btn btn-primary" id="submitBtn">Envoyer la demande</button>
+      <div class="form-msg success" id="formMsg">Message envoyé — on te recontacte sous 24h.</div>
+      <div class="form-msg error" id="formMsgError">Erreur d'envoi. Réessaie ou appelle-nous directement.</div>
+    </form>
+
+    <div class="find-us-head">
+      <h2>Retrouve-nous ici</h2>
+    </div>
+    <div class="find-cards">
+      <div class="find-card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><h4>Téléphone</h4><p>+261 34 60 780 43</p></div>
+      </div>
+      <div class="find-card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div>
+        <div><h4>Email</h4><p>jeanandolalaina@gmail.com</p></div>
+      </div>
+      <div class="find-card">
+        <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h4>Adresse</h4><p>Lot.117-E/3708 Tsaramandroso, Fianarantsoa</p></div>
+      </div>
+    </div>
+
+    <div class="map-box" id="mapBox">
+      <div class="map-note" id="mapNote"><span class="dot"></span> Localisation de la concession</div>
+      <div class="map-pin" id="mapPin" style="display:none;"></div>
+      <button class="map-search-btn" id="locateBtn" title="Utiliser ma position" aria-label="Utiliser ma position">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+      </button>
+      <a class="map-gmaps-btn" id="gmapsLink" href="https://www.google.com/maps/search/?api=1&query=-21.4536,47.0854" target="_blank" rel="noopener">Voir sur Google Maps →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-logo">TOKAS<span>MOTO</span></div>
+      <div class="footer-cols">
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#catalogue">Catalogue</a></li>
+            <li><a href="#simulateur">Financement</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Catégories</h4>
+          <ul>
+            <li>Sportives</li>
+            <li>Naked</li>
+            <li>Scooters</li>
+            <li>Électriques</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>+261 34 60 780 43</li>
+            <li>jeanandolalaina@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Tokas Moto — Concessionnaire agréé.</span>
+      <span>Fianarantsoa, Madagascar</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="motos.js"></script>
+<script src="supabase-config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
